@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Series con Web Workers</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Generar Series en Paralelo</h2>
+
+  <div class="fila-superior">
+
+    <div class="serie">
+      <label for="limite">Hasta qué número quieres la serie:</label>
+      <input type="number" id="limite" value="20">
+    </div>
+
+    <div class="cuadro-grande">
+      <p id="texto1">
+Naruto es un anime que narra la historia de un joven ninja
+que sueña con convertirse en el líder de su aldea y ser reconocido por 
+todos. Desde pequeño carga con el peso de llevar sellado en su interior 
+al Zorro de Nueve Colas, una bestia que atacó la aldea años atrás. Debido a esto, 
+fue rechazado y marginado por la mayoría de la gente, lo que lo llevó a esforzarse más 
+que nadie para demostrar su valor A lo largo de la serie, Naruto entrena duramente, hace
+amigos leales y supera pruebas cada vez más difíciles. Su camino está marcado por la 
+perseverancia, la amistad y el deseo de proteger a los demás. Además, se enfrenta a poderosos 
+enemigos y descubre secretos sobre su propio origen. La trama combina acción, drama y lecciones 
+de vida profundas. Con el tiempo, Naruto inspira a quienes lo rodean y se convierte en símbolo de esperanza.
+      </p>
+    </div>
+
+
+    <div class="cuadro-pequeno">
+      <span id="palabra">vida</span>
+    </div>
+
+    <button id="generar">Generar</button>
+  </div>
+
+  <h3>Resultados:</h3>
+  <pre id="salida"></pre>
+
+  <div id="resultado-palabra"></div>
+
+  <script src="app.js"></script>
+  
+</body>
+</html>

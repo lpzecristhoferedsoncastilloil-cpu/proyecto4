@@ -1,0 +1,75 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: #f0f4f8;
+}
+
+h2 {
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+.fila-superior {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.serie {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.cuadro-grande {
+  border: 1px solid #3498db;
+  padding: 80px;
+  width: 300px;
+  height: 300px;
+  overflow: auto;
+  background: #ecfaff;
+  border-radius: 8px;
+  box-shadow: 1px 1px 1px rgba(0,0,0,0.1);
+}
+
+.cuadro-pequeno {
+  border: 2px solid #27ae60;
+  padding: 10px;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #e9fbe9;
+  font-weight: bold;
+  border-radius: 8px;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+
+button {
+  height: 40px;
+  padding: 0 15px;
+  border: none;
+  border-radius: 6px;
+  background: #2980b9;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 2px 2px 6px rgba(0,0,0,0.1);
+}
+
+button:hover {
+  background: #1f6391;
+}
+
+#salida, #resultado-palabra {
+  margin-top: 15px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  background: #fff;
+  min-height: 40px;
+  white-space: pre-wrap;
+  border-radius: 6px;
+  box-shadow: 1px 1px 4px rgba(0,0,0,0.05);
+}
